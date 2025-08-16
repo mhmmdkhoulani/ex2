@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+.dashboardContent {
+  display: flex;
+  justify-content: space-between;
+}
+.dashboardContent .left {
+  flex: 2;
+  margin-right: 20px;
+}
+
+.dashboardContent .right {
+  flex: 1;
+  padding: 0 20px;
+}
+
+.usersList {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.usersList .card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  width: 300px;
+}
+
+.userForm {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 5px;
+  padding: 20px;
+}
+.userForm form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.userForm form input,
+.userForm form button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.userForm form button {
+  background-color: #28a745;
+  color: white;
+  cursor: pointer;
+}
+.userForm form button:hover {
+  background-color: #218838;
+}
+.userForm .error-message {
+  color: red;
+  font-size: 0.8em;
+}
